@@ -1,4 +1,38 @@
 {
   "version": 1,
-  "mappings": {}
+  "mappings": {},
+  "servers": {
+    "server_1": {
+      "origin": "cdnhost.lol",
+      "domain": "cdnhost.lol"
+    },
+    "server_2": {
+      "origin": "cdnzo.com",
+      "domain": "cdnzo.com"
+    },
+    "server_3": {
+      "origin": "dlkfa.com",
+      "domain": "dlkfa.com"
+    },
+    "server_4": {
+      "origin": "dlserver1010.info",
+      "domain": "dlserver1010.info"
+    },
+    "server_5": {
+      "origin": "dlserver8080.info",
+      "domain": "dlserver8080.info"
+    },
+    "server_6": {
+      "origin": "dlserver9090.info",
+      "domain": "dlserver9090.info"
+    },
+    "server_7": {
+      "origin": "gooyaserver.com",
+      "domain": "gooyaserver.com"
+    },
+    "server_8": {
+      "origin": "kinguploadf2m15.info",
+      "domain": "kinguploadf2m15.info"
+    }
+  }
 }
